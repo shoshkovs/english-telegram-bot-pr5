@@ -1,0 +1,2 @@
+Методичка ПР5, Е. Л. Турнецкая, СПбГЭТУ «ЛЭТИ», 2024.
+https://github.com/python-telegram-bot/python-telegram-bot
