@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160"><rect width="800" height="160" fill="white"/><text x="30" y="70" font-family="sans-serif" font-size="24">User → Telegram adapter (planned) → Vocabulary</text><text x="30" y="115" font-family="sans-serif" font-size="20">Current prototype: local Python + JSON</text></svg>
